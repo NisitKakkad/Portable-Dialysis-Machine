@@ -12,7 +12,7 @@ static void printStatus() {
   const FlowReadings& f = flowReadings();
 
   Serial.print("OpTime: ");       Serial.print(timerBuf);
-  Serial.print(" | Battery sample: "); Serial.print(batteryPercentSample());
+  Serial.print(" | Battery: "); Serial.print(batteryPercentSample());
   Serial.print("% | BPM: ");      Serial.print(pulseBpm(), 1);
   Serial.print(" | Clot: ");      Serial.print(clotStatus());
   Serial.print(" | Air: ");       Serial.print(airBubbleStatus());

@@ -81,7 +81,7 @@ void displayUpdate(unsigned long now) {
   display.drawLine(0, 9, 127, 9, SSD1306_WHITE);
 
   display.setCursor(0, 12);
-  display.print("Battery sample: ");
+  display.print("Battery: ");
   display.print(batteryPercentSample());
   display.print("%");
 
